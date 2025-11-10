@@ -1,0 +1,24 @@
+h1 {
+    color: orange;
+    text-align: center;
+}
+
+p {
+    color: purple;
+    /* padding: 2px; */ 
+    padding-bottom: 1px;
+    padding-left: 2px;
+    padding-right: 3px;
+    padding-top: 4px;
+    /* border: 3px solid red;*/
+    border-width: 3px;
+    border-style: solid;
+    border-color: red;
+    margin: 2px;
+    /* outline: 2px solid gold;  */
+}
+
+/* Single-Multi
+Line
+Comment
+*/
